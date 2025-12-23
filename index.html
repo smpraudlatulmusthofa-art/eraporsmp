@@ -130,16 +130,16 @@ async function search() {
             
             if (!data.link || data.link === "" || data.link === "-") {
                 actionContent = `
-                    <div class="mt-4 p-4 bg-rose-50 border border-rose-100 rounded-2xl flex items-center gap-3">
+                    <div class="mt-4 p-4 bg-rose-50 border border-rose-100 rounded-2xl flex items-start gap-3">
                         <i data-lucide="info" class="w-5 h-5 text-rose-500 shrink-0"></i>
                         <p class="text-rose-800 font-bold text-[11px] leading-tight">
-                            Rapor belum tersedia. Hubungi wali kelas.
+                            Rapor belum tersedia. Silakan hubungi wali kelas.
                         </p>
                     </div>`;
             } else {
                 actionContent = `
                     <a href="${data.link}" target="_blank"
-                        class="mt-4 w-full bg-gradient-to-r from-indigo-600 to-violet-600 text-white py-4 rounded-2xl flex items-center justify-center gap-3 font-bold hover:from-indigo-700 hover:to-violet-700 shadow-lg shadow-indigo-500/30 transition-all transform active:scale-[0.98]">
+                        class="mt-4 w-full bg-gradient-to-r from-indigo-600 to-violet-600 text-white py-3 rounded-xl flex items-center justify-center gap-2 text-xs font-extrabold hover:from-indigo-700 hover:to-violet-700 transition-all transform active:scale-[0.98] shadow-md shadow-indigo-200">
                         <i data-lucide="external-link" class="w-4 h-4"></i>
                         LIHAT RAPOR DIGITAL
                     </a>`;
